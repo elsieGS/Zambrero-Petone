@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zambrero Petone</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #00e676;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+    url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+}
+
+.hero p {
+  opacity: 0.8;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #00e676;
+  border-radius: 30px;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* SECTION */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* MENU CARDS */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  color: #00e676;
+}
+
+/* LOCATION */
+.location {
+  background: #000;
+}
+
+/* FOOTER */
+.footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#food">Food</a>
+  <a href="#menu">Menu</a>
+  <a href="#visit">Visit</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>FEEL GOOD MEX 🌯</h1>
+  <p>Zambrero Petone</p>
+  <a class="btn" href="https://www.ubereats.com" target="_blank">Order Now</a>
+</section>
+
+<!-- FOOD -->
+<section class="section" id="food">
+  <h2>Our Food</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b">
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+    <img src="https://images.unsplash.com/photo-1601924638867-3ec3c4a2b4e4">
+    <img src="https://images.unsplash.com/photo-1613145997970-db84a7975fbb">
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <h2>Menu</h2>
+  <div class="menu-grid">
+    <div class="card">
+      <h3>Burritos</h3>
+      <p>Loaded with rice, beans & your choice of fillings</p>
+    </div>
+    <div class="card">
+      <h3>Bowls</h3>
+      <p>All the flavour, no tortilla</p>
+    </div>
+    <div class="card">
+      <h3>Nachos</h3>
+      <p>Crunchy, cheesy, and fully loaded</p>
+    </div>
+    <div class="card">
+      <h3>Tacos</h3>
+      <p>Quick, fresh, and packed with flavour</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section">
+  <h2>Eat Good. Do Good.</h2>
+  <p>Every meal helps provide food to someone in need.</p>
+</section>
+
+<!-- LOCATION -->
+<section class="section location" id="visit">
+  <h2>Visit Us</h2>
+  <p>173 Jackson Street, Petone</p>
+  <p>Open 7 Days</p>
+
+  <br>
+
+  <a class="btn" href="https://maps.google.com" target="_blank">Get Directions</a>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <h2>Hungry?</h2>
+  <a class="btn" href="https://www.ubereats.com" target="_blank">Order Pickup</a>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p>© 2026 Zambrero Petone</p>
+</div>
+
+</body>
+</html>
